@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detroit Auto: автосервис в Челябинске, ремонт и диагностика иномарок</title>
+    <meta
+      name="description"
+      content="Detroit Auto, Челябинск, Копейское шоссе, 2Б. Компьютерная диагностика, ремонт двигателей и МКПП, ходовая, электрика. Рейтинг 4.9 в 2ГИС."
+    />
+    <meta name="theme-color" content="#111827" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Oswald:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <!-- шапка -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="logo" href="#top" aria-label="Detroit Auto, на главную">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-text">Detroit Auto</span>
+        </a>
+
+        <nav class="nav" id="site-nav" aria-label="Основная навигация">
+          <ul class="nav-list">
+            <li><a href="#about">О сервисе</a></li>
+            <li><a href="#services">Услуги и цены</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+          <a class="btn btn-primary nav-cta" href="#contacts">Записаться на ремонт</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn-primary header-cta" href="#contacts">Записаться на ремонт</a>
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Переключить тему оформления">
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+            </svg>
+          </button>
+          <button class="icon-btn burger" id="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+            <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+            <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- первый экран -->
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-img"
+          src="photos/avtomobil_na_podemnike_v_avtoservise_vo_vremya_remonta.jpg"
+          alt="Чёрный кроссовер с открытым капотом на подъёмнике в боксе Detroit Auto"
+          fetchpriority="high"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 id="hero-title">Ремонт иномарок. Сначала диагностика, потом смета.</h1>
+            <p class="hero-lead">
+              Компьютерная диагностика, ремонт двигателей и МКПП, ходовая и электрика. Иномарки в Челябинске, гарантия на сложные работы.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="#contacts">Записаться на ремонт</a>
+              <a class="btn btn-ghost btn-lg" href="#services">Услуги и цены</a>
+            </div>
+          </div>
+          <aside class="hero-plate" aria-label="Рейтинг и график работы">
+            <div class="plate-rating">
+              <span class="plate-score">4.9</span>
+              <span class="plate-star" aria-hidden="true">★</span>
+              <span class="plate-meta">42 оценки<br />в 2ГИС</span>
+            </div>
+            <dl class="plate-hours">
+              <div><dt>Пн-Пт</dt><dd>09:00-19:00</dd></div>
+              <div><dt>Сб-Вс</dt><dd>10:00-19:30</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- о компании и преимущества -->
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-media">
+            <img
+              src="photos/chernyy_avtomobil_lexus_na_podemnike_v_avtoservise.jpg"
+              alt="Чёрный Lexus RX на подъёмнике, под ним снятый узел на тележке"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-body">
+            <div class="section-head">
+              <h2 id="about-title">Detroit Auto: сервис, где двигатель и коробку не отдают наугад</h2>
+              <p class="section-lead">
+                Легковой автосервис на Копейском шоссе в Челябинске. Берём работы от замены масла до ремонта двигателей и МКПП, запчасти для иномарок подбираем сами.
+              </p>
+            </div>
+            <ol class="thesis-list">
+              <li class="thesis reveal">
+                <span class="thesis-num">01</span>
+                <div>
+                  <h3>Диагностика до ремонта</h3>
+                  <p>Каждый ремонт начинается с компьютерной диагностики. Сначала находим причину, потом называем объём работ и стоимость.</p>
+                </div>
+              </li>
+              <li class="thesis reveal">
+                <span class="thesis-num">02</span>
+                <div>
+                  <h3>Оборудование для иномарок</h3>
+                  <p>Подъёмники в боксе, верстак для разборки узлов и профильный инструмент. Запчасти для иномарок доступны под заказ.</p>
+                </div>
+              </li>
+              <li class="thesis reveal">
+                <span class="thesis-num">03</span>
+                <div>
+                  <h3>Гарантия на сложный ремонт</h3>
+                  <p>МКПП, бензиновые двигатели, головки блока цилиндров: по этим работам даём гарантию. Условия фиксируем при записи.</p>
+                </div>
+              </li>
+              <li class="thesis reveal">
+                <span class="thesis-num">04</span>
+                <div>
+                  <h3>Рейтинг 4.9 по 42 оценкам</h3>
+                  <p>Это данные карточки в 2ГИС. Сервис работает семь дней в неделю: по будням до 19:00, в выходные до 19:30.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- услуги и цены -->
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="services-title">Услуги и цены</h2>
+            <p class="section-lead">
+              Четыре направления, под которые у нас есть оборудование и опыт. Точную стоимость называем после диагностики.
+            </p>
+          </div>
+
+          <div class="cards">
+            <article class="card reveal">
+              <img
+                class="card-photo"
+                src="photos/snyataya_s_dvigatelya_golovka_bloka_tsilindrov_na_verstake_v.jpg"
+                alt="Снятая головка блока цилиндров на верстаке в мастерской"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <div class="card-top">
+                  <span class="card-num">01</span>
+                  <h3>Двигатель и МКПП</h3>
+                </div>
+                <p class="card-price"><span>Стоимость</span><strong>рассчитаем после диагностики</strong></p>
+                <ul class="card-list">
+                  <li>Ремонт бензиновых двигателей</li>
+                  <li>Ремонт МКПП</li>
+                  <li>Сварочные работы</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <img
+                class="card-photo"
+                src="photos/podkapotnoe_prostranstvo_avtomobilya_s_moschnym_dvigatelem_i.jpg"
+                alt="Подкапотное пространство с мощным двигателем и турбиной"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <div class="card-top">
+                  <span class="card-num">02</span>
+                  <h3>Диагностика</h3>
+                </div>
+                <p class="card-price"><span>Стоимость</span><strong>назовём при записи</strong></p>
+                <ul class="card-list">
+                  <li>Компьютерная диагностика автомобилей</li>
+                  <li>Поиск причины неисправности</li>
+                  <li>Смета до начала ремонта</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <img
+                class="card-photo"
+                src="photos/avtomobil_na_podemnike_v_avtoservise_vo_vremya_obsluzhivaniy.jpg"
+                alt="Автомобиль на подъёмнике во время обслуживания ходовой части"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <div class="card-top">
+                  <span class="card-num">03</span>
+                  <h3>Ходовая и выхлоп</h3>
+                </div>
+                <p class="card-price"><span>Стоимость</span><strong>зависит от узла и модели</strong></p>
+                <ul class="card-list">
+                  <li>Ремонт ходовой части</li>
+                  <li>Ремонт выхлопных систем</li>
+                  <li>Замена масла</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <img
+                class="card-photo"
+                src="photos/siniy_avtomobil_na_podemnike_v_avtoservise_s_otkrytym_kapoto.jpg"
+                alt="Синий автомобиль с открытым капотом на подъёмнике"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <div class="card-top">
+                  <span class="card-num">04</span>
+                  <h3>Электрика и климат</h3>
+                </div>
+                <p class="card-price"><span>Стоимость</span><strong>считаем по модели авто</strong></p>
+                <ul class="card-list">
+                  <li>Ремонт стартеров и генераторов</li>
+                  <li>Обслуживание климатических систем</li>
+                  <li>Установка и ремонт автооптики</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="services-foot">
+            <p>Нужна запчасть для иномарки? Закажем и установим в одном месте.</p>
+            <a class="btn btn-primary" href="#contacts">Записаться на ремонт</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- отзывы -->
+      <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="container reviews-grid">
+          <aside class="rating-card" aria-label="Рейтинг в 2ГИС">
+            <p class="rating-score"><span>4.9</span><span class="rating-star" aria-hidden="true">★</span></p>
+            <p class="rating-count">42 оценки в 2ГИС</p>
+            <ul class="rating-points">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
+                Честная диагностика
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
+                Оборудование для иномарок
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
+                Гарантия на МКПП и двигатели
+              </li>
+            </ul>
+            <a
+              class="btn btn-outline-light"
+              href="https://2gis.ru/chelyabinsk/firm/70000001063540446"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Смотреть отзывы в 2ГИС</a>
+          </aside>
+
+          <div class="reviews-body">
+            <div class="section-head">
+              <h2 id="reviews-title">Рейтинг 4.9 в 2ГИС</h2>
+              <p class="section-lead">
+                Отзывы клиентов читайте в карточке сервиса: там они лежат целиком, без правок. Ниже то, чем мы занимаемся каждый день.
+              </p>
+            </div>
+            <ul class="fact-stack">
+              <li class="fact reveal">
+                <h3>Ремонт МКПП и двигателей</h3>
+                <p>Разборка узлов на верстаке, дефектовка головки блока цилиндров, сборка и проверка.</p>
+              </li>
+              <li class="fact reveal">
+                <h3>Компьютерная диагностика</h3>
+                <p>Считываем ошибки, сверяем с состоянием узлов и только потом предлагаем ремонт.</p>
+              </li>
+              <li class="fact reveal">
+                <h3>Запчасти для иномарок</h3>
+                <p>Подбираем и заказываем детали под конкретный автомобиль, устанавливаем на месте.</p>
+              </li>
+              <li class="fact reveal">
+                <h3>Семь дней в неделю</h3>
+                <p>По будням с 09:00 до 19:00, в субботу и воскресенье с 10:00 до 19:30.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- галерея -->
+      <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="gallery-title">Галерея</h2>
+            <p class="section-lead">Бокс, подъёмники и узлы в работе. Нажмите на кадр, чтобы увеличить.</p>
+          </div>
+
+          <div class="gallery-rows">
+            <div class="gallery-row row-a">
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Автомобиль на подъёмнике во время ремонта">
+                  <img src="photos/avtomobil_na_podemnike_v_avtoservise_vo_vremya_remonta.jpg" alt="Автомобиль на подъёмнике во время ремонта" loading="lazy" />
+                </button>
+                <figcaption>Кроссовер на подъёмнике, работы под днищем</figcaption>
+              </figure>
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Чёрный Lexus на подъёмнике">
+                  <img src="photos/chernyy_avtomobil_lexus_na_podemnike_v_avtoservise.jpg" alt="Чёрный Lexus на подъёмнике в автосервисе" loading="lazy" />
+                </button>
+                <figcaption>Lexus RX, снятый узел на тележке</figcaption>
+              </figure>
+            </div>
+
+            <div class="gallery-row row-b">
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Блок цилиндров двигателя">
+                  <img src="photos/na_foto_izobrazhen_blok_tsilindrov_avtomobilnogo_dvigatelya.jpg" alt="Блок цилиндров автомобильного двигателя" loading="lazy" />
+                </button>
+                <figcaption>Блок цилиндров перед дефектовкой</figcaption>
+              </figure>
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Головка блока цилиндров на верстаке">
+                  <img src="photos/snyataya_s_dvigatelya_golovka_bloka_tsilindrov_na_verstake_v.jpg" alt="Снятая с двигателя головка блока цилиндров на верстаке" loading="lazy" />
+                </button>
+                <figcaption>Головка блока цилиндров на верстаке</figcaption>
+              </figure>
+            </div>
+
+            <div class="gallery-row row-a">
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Подкапотное пространство с турбиной">
+                  <img src="photos/podkapotnoe_prostranstvo_avtomobilya_s_moschnym_dvigatelem_i.jpg" alt="Подкапотное пространство автомобиля с мощным двигателем и турбиной" loading="lazy" />
+                </button>
+                <figcaption>Мотор с турбиной под капотом</figcaption>
+              </figure>
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Рабочий ремонтирует двигатель">
+                  <img src="photos/rabochiy_v_spetsodezhde_remontiruet_avtomobilnyy_dvigatel_na.jpg" alt="Рабочий в спецодежде ремонтирует автомобильный двигатель" loading="lazy" />
+                </button>
+                <figcaption>Сборка двигателя на стенде</figcaption>
+              </figure>
+            </div>
+
+            <div class="gallery-row row-b">
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Автомобиль на подъёмнике во время обслуживания">
+                  <img src="photos/avtomobil_na_podemnike_v_avtoservise_vo_vremya_obsluzhivaniy.jpg" alt="Автомобиль на подъёмнике в автосервисе во время обслуживания" loading="lazy" />
+                </button>
+                <figcaption>Плановое обслуживание на подъёмнике</figcaption>
+              </figure>
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Синий автомобиль с открытым капотом">
+                  <img src="photos/siniy_avtomobil_na_podemnike_v_avtoservise_s_otkrytym_kapoto.jpg" alt="Синий автомобиль на подъёмнике с открытым капотом" loading="lazy" />
+                </button>
+                <figcaption>Диагностика с поднятым автомобилем</figcaption>
+              </figure>
+            </div>
+
+            <div class="gallery-row row-a">
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Фасад автосервиса">
+                  <img src="photos/fasad_zdaniya_avtoservisa_s_reklamnymi_bannerami_i_vyveskoy.jpg" alt="Фасад здания автосервиса с рекламными баннерами и вывеской" loading="lazy" />
+                </button>
+                <figcaption>Фасад: Копейское шоссе, 2Б</figcaption>
+              </figure>
+              <figure class="gallery-fig">
+                <button class="gallery-item" type="button" aria-label="Открыть фото: Кофейный автомат в зоне ожидания">
+                  <img src="photos/chernyy_kofeynyy_avtomat_ustanovlen_u_seroy_steny_v_pomesche.jpg" alt="Чёрный кофейный автомат у серой стены в помещении" loading="lazy" />
+                </button>
+                <figcaption>Кофейный автомат в зоне ожидания</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- контакты и карта -->
+      <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+        <div class="container contacts-grid">
+          <div class="contacts-body">
+            <div class="section-head">
+              <h2 id="contacts-title">Контакты</h2>
+              <p class="section-lead">Оставьте номер и коротко опишите проблему. Администратор перезвонит и подберёт время.</p>
+            </div>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Адрес</span>
+                <span>Челябинск, Копейское шоссе, 2Б, ЧКПЗ пос., 454012</span>
+              </li>
+              <li>
+                <span class="contact-label">Администратор</span>
+                <a class="mono" href="tel:+79028608333">8 902 860-83-33</a>
+              </li>
+              <li>
+                <span class="contact-label">Директор</span>
+                <a class="mono" href="tel:+73519000080">8 351 900-00-80</a>
+              </li>
+              <li>
+                <span class="contact-label">Telegram</span>
+                <a href="https://t.me/+79028608333" target="_blank" rel="noopener noreferrer">+7 902 860-83-33</a>
+              </li>
+              <li>
+                <span class="contact-label">Почта</span>
+                <a href="mailto:s.abduvaleev@gmail.com">s.abduvaleev@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-label">Часы работы</span>
+                <span class="mono-block">Пн-Пт 09:00-19:00<br />Сб-Вс 10:00-19:30</span>
+              </li>
+            </ul>
+
+            <form class="lead-form" id="lead-form" novalidate>
+              <div class="field">
+                <label for="f-name">Имя</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required />
+                <p class="field-error" id="f-name-err" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Телефон</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" required />
+                <p class="field-error" id="f-phone-err" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="f-car">Автомобиль и проблема</label>
+                <textarea id="f-car" name="car" rows="3" placeholder="Марка, модель, год, что случилось"></textarea>
+              </div>
+              <button class="btn btn-primary btn-lg" type="submit">Записаться на ремонт</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="map-wrap">
+            <iframe
+              class="map"
+              title="Карта: Detroit Auto, Копейское шоссе, 2Б, Челябинск"
+              src="https://yandex.ru/map-widget/v1/?ll=61.51197%2C55.122053&z=16&pt=61.51197%2C55.122053,pm2rdm"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <a
+              class="map-link"
+              href="https://yandex.ru/maps/?ll=61.51197%2C55.122053&z=16&pt=61.51197%2C55.122053,pm2rdm"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Открыть в Яндекс Картах</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- подвал -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <p class="footer-name">Detroit Auto</p>
+          <p class="footer-sub">Автосервис для иномарок, Челябинск</p>
+        </div>
+        <div class="footer-mid">
+          <p>Копейское шоссе, 2Б, ЧКПЗ пос.</p>
+          <p class="mono">Пн-Пт 09:00-19:00, Сб-Вс 10:00-19:30</p>
+        </div>
+        <div class="footer-links">
+          <a class="mono footer-phone" href="tel:+79028608333">8 902 860-83-33</a>
+          <div class="footer-social">
+            <a href="https://t.me/+79028608333" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a href="https://2gis.ru/chelyabinsk/firm/70000001063540446" target="_blank" rel="noopener noreferrer">2ГИС</a>
+            <a href="mailto:s.abduvaleev@gmail.com">Почта</a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-copy">
+        <p>© <span id="year">2025</span> Detroit Auto</p>
+      </div>
+    </footer>
+
+    <!-- просмотр фото -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+      <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Закрыть">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+      <button class="lb-btn lb-prev" type="button" id="lb-prev" aria-label="Предыдущее фото">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+      </button>
+      <button class="lb-btn lb-next" type="button" id="lb-next" aria-label="Следующее фото">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>
+      </button>
+      <figure class="lb-fig">
+        <img id="lb-img" src="" alt="" />
+        <figcaption id="lb-cap"></figcaption>
+      </figure>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
